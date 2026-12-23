@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="110" viewBox="0 0 1120 110" role="img" aria-label="Technology icons for Python, R, Kafka, Redis, MongoDB, Docker and Tableau">
+  <rect x="1" y="1" width="1118" height="108" rx="13" fill="#0e2035" stroke="#31506a" stroke-width="2"/>
+  <g stroke="#31506a" stroke-width="1"><path d="M160 17v76M320 17v76M480 17v76M640 17v76M800 17v76M960 17v76"/></g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="600" fill="#e2e8f0" text-anchor="middle">
+    <g transform="translate(80 39)"><path d="M-23 0v-12q0-9 10-9H0q11 0 11 11v9H-10v7h-5q-8 0-8-6" fill="#4ba4e6"/><path d="M23 0v12q0 9-10 9H0q-11 0-11-11V1h21v-7h5q8 0 8 6" fill="#f9cf5a"/><circle cx="-10" cy="-13" r="2.5" fill="#0e2035"/><circle cx="10" cy="13" r="2.5" fill="#0e2035"/><text y="46">Python</text></g>
+    <g transform="translate(240 39)"><ellipse rx="24" ry="17" fill="none" stroke="#b8c5d5" stroke-width="5"/><text x="4" y="15" font-size="40" font-weight="700" fill="#63b3ed">R</text><text y="46">R</text></g>
+    <g transform="translate(400 39)"><g stroke="#67e8f9" stroke-width="2.7" fill="none"><path d="M-9-16V16M-9 0L13-16M-9 0L13 16"/><circle cx="-9" cy="-18" r="6"/><circle cx="-9" cy="0" r="6"/><circle cx="-9" cy="18" r="6"/><circle cx="13" cy="-18" r="6"/><circle cx="13" cy="18" r="6"/></g><text y="46">Kafka</text></g>
+    <g transform="translate(560 39)"><g stroke="#ff8585" stroke-width="2" fill="#b93d4b" stroke-linejoin="round"><path d="M-26 8L0 21 26 8V0L0 13-26 0Z"/><path d="M-26-2L0 11 26-2v-8L0 3-26-10Z"/><path d="M-26-12L0 1 26-12 0-24Z"/></g><text y="46">Redis</text></g>
+    <g transform="translate(720 39)"><path d="M0-25C-25-3-19 12 0 20 19 12 25-3 0-25Z" fill="#62d69a"/><path d="M0-22V24" stroke="#165d4a" stroke-width="2"/><text y="46">MongoDB</text></g>
+    <g transform="translate(880 39)"><g fill="#54b9fa"><rect x="-23" y="-12" width="11" height="9" rx="1"/><rect x="-10" y="-12" width="11" height="9" rx="1"/><rect x="3" y="-12" width="11" height="9" rx="1"/><rect x="3" y="-23" width="11" height="9" rx="1"/><path d="M-30 0H23l6-8 8 3-7 11Q16 24-7 21-27 21-30 0Z"/></g><text y="46">Docker</text></g>
+    <g transform="translate(1040 39)"><g stroke-width="3" stroke-linecap="round"><path d="M0-11V11M-11 0H11" stroke="#f5a64d"/><path d="M-20-20v12m-6-6h12M20 8v12m-6-6h12" stroke="#63b3ed"/><path d="M20-20v12m-6-6h12M-20 8v12m-6-6h12" stroke="#94a3b8"/></g><text y="46">Tableau</text></g>
+  </g>
+</svg>

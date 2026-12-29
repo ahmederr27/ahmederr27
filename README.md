@@ -34,3 +34,7 @@ I'm a Big Data student seeking a **Data Engineering internship**. My projects fo
 
 - **Bachelor?s degree in Big Data Infrastructure, Processing and Analytics** ? In progress
 - **BTS in Computer Application Development** ? Completed
+
+## Contact
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ahmed-errachide/)

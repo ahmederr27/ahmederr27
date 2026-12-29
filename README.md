@@ -6,8 +6,12 @@ I'm studying Big Data and looking for a **Data Engineering internship**. My curr
 
 | Project | What it demonstrates |
 | --- | --- |
-| [**SmartFactory IoT**](https://github.com/ahmederr27/SmartFactory-IoT) | An end-to-end pipeline for simulated factory telemetry. Kafka ingests events, Redis Streams supports real-time processing, and MongoDB stores windowed aggregates for a FastAPI and React dashboard. |
-| [**Python Labs**](https://github.com/ahmederr27/Python-Labs) | Jupyter exercises on loops, functions, and lists. |
+| [**SmartFactory IoT**](https://github.com/ahmederr27/SmartFactory-IoT) | Simulated factory telemetry with Apache Kafka, Redis Streams, MongoDB, and a monitoring dashboard. |
+| [**Big Data Labs**](https://github.com/ahmederr27/Big-Data-Labs) | Practical work in event streaming, distributed storage, and querying across seven technologies. |
+| [**Cinema & Streaming Analytics**](https://github.com/ahmederr27/Cinema-Streaming-Analytics) | Four Tableau dashboards for release trends, audience ratings, and movie finances, with fictional demo data. |
+| [**CampusColoc**](https://github.com/ahmederr27/CampusColoc) | Student housing and roommate matching with a synthetic campus catalog and repeatable PostgreSQL imports. |
+| [**Telecom Churn Prediction**](https://github.com/ahmederr27/Telecom-Churn-Prediction) | An R pipeline that compares linear and radial SVMs on held-out data, with a synthetic demo. |
+| [**Python Labs**](https://github.com/ahmederr27/Python-Labs) | Three Jupyter notebooks on loops, functions, and lists. |
 
 ## Technical skills
 

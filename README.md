@@ -1,6 +1,6 @@
-<img src="assets/banner.png" alt="Ahmed Errachide ? Big Data student and aspiring data engineer" width="100%">
+<img src="assets/banner.png" alt="Ahmed Errachide, Big Data student and aspiring data engineer" width="100%">
 
-I'm studying Big Data and looking for a **Data Engineering internship**. My current focus is building event pipelines and making their data and behavior easier to inspect, from ingestion through storage and dashboards.
+I'm a Big Data student seeking a **Data Engineering internship**. My projects focus on event-driven ingestion, data storage and quality checks, with dashboards that make pipeline results easier to inspect.
 
 ## Featured projects
 
@@ -34,7 +34,3 @@ I'm studying Big Data and looking for a **Data Engineering internship**. My curr
 
 - **Bachelor?s degree in Big Data Infrastructure, Processing and Analytics** ? In progress
 - **BTS in Computer Application Development** ? Completed
-
-## Contact
-
-Find me on GitHub at [@ahmederr27](https://github.com/ahmederr27). My [contribution activity](https://github.com/ahmederr27?tab=overview) is maintained by GitHub.

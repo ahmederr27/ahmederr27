@@ -33,4 +33,4 @@ I'm studying Big Data and looking for a **Data Engineering internship**. My curr
 
 ## Contact
 
-Find me on GitHub at [@ahmederr27](https://github.com/ahmederr27). My [contribution activity](https://github.com/ahmederr27#js-contribution-activity) is maintained by GitHub.
+Find me on GitHub at [@ahmederr27](https://github.com/ahmederr27). My [contribution activity](https://github.com/ahmederr27?tab=overview) is maintained by GitHub.

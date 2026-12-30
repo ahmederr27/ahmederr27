@@ -10,7 +10,7 @@ I'm a Big Data student seeking a **Data Engineering internship**. My projects fo
 | [**Big Data Labs**](https://github.com/ahmederr27/Big-Data-Labs) | Practical work in event streaming, distributed storage, and querying across seven technologies. |
 | [**Cinema & Streaming Analytics**](https://github.com/ahmederr27/Cinema-Streaming-Analytics) | Four Tableau dashboards for release trends, audience ratings, and movie finances, with fictional demo data. |
 | [**CampusColoc**](https://github.com/ahmederr27/CampusColoc) | Student housing and roommate matching with a synthetic campus catalog and repeatable PostgreSQL imports. |
-| [**Telecom Churn Prediction**](https://github.com/ahmederr27/Telecom-Churn-Prediction) | An R pipeline that compares linear and radial SVMs on held-out data, with a synthetic demo. |
+| **Telecom Churn Prediction** | An R pipeline that compares linear and radial SVMs on held-out data, with a synthetic demo. |
 | [**Python Labs**](https://github.com/ahmederr27/Python-Labs) | Three Jupyter notebooks on loops, functions, and lists. |
 
 ## Technical skills
@@ -37,4 +37,4 @@ I'm a Big Data student seeking a **Data Engineering internship**. My projects fo
 
 ## Contact
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/ahmed-errachide/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/ahmed-errachide-6a1801375/)
